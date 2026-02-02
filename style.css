@@ -1,0 +1,179 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+.conteiner{
+    width: 45%;
+    margin-left: auto;
+    margin-right: auto;
+}
+#nevber{
+    text-align: center;
+    background-color:  #003366; 
+    padding: 20px 0px;
+}
+#nevber h1{
+    color: #fff;
+    font-size: 30px;
+}
+.nevlink{
+    color: #fff;
+    text-decoration: none;
+margin-left: 15px;
+margin-right: 15px;
+font-weight: 700;
+}
+.link-item{
+  margin-top: 20px;
+}
+#herosection{
+    background-color: #00509E;
+    text-align: center;
+    padding: 80px 0px;
+}
+#herosection h1{
+    text-transform: capitalize;
+    color: #fff;
+    font-size: 65px;
+}
+#herosection p{
+    color: rgb(227, 233, 238);
+    width: 40%;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.3rem;
+    
+}
+#herosection button{
+margin-top: 25px;
+background-color: #ffcc00;
+font-size: 1.5rem;
+padding: 12px 24px;
+text-transform: capitalize;
+border: 1px solid color(srgb rgb(233, 244, 76) rgb(237, 255, 75) rgb(208, 236, 70));
+font-weight: 600;
+}
+#about{
+    padding: 50px 0px;
+}
+#about h2{
+    color: #003366;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 50px;
+    text-decoration: underline;
+    text-transform: capitalize;
+}
+#about p{
+    line-height: 2.5rem;
+    font-size: 30px;
+    text-align: justify;
+    color: #444;
+    width: 600;
+}
+#service{
+    background-color: #F9F9F9;
+    padding: 30px 0px;
+    border: 1px solid gray;
+}
+#service h2{
+    color: #003366;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 50px;
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+    #service .visa{
+text-align: center;
+background-color: #E3F2FD;
+border: 1px solid #5f86a1 ;
+padding: 30px 25px;
+margin-bottom: 30px;
+margin-top: 30px;
+    }
+    #service .visa h3{
+color: #00509E;
+      text-transform: capitalize;
+      font-size: 25px;
+      margin-bottom:13px ;
+    }
+     #service .visa p{
+        line-height: 1.9rem;
+       font-size: 19px;
+     }
+     #package h2{
+        padding:50px 0px;
+        color: #003366;
+        text-decoration: underline;
+       font-size: 40px;
+               text-align: center;
+     }
+     .card{
+        border: 4px solid #003366;
+        padding: 25px 20px;
+        margin-bottom: 20px;
+     }
+     .card h3{
+        color:#003366;
+        font-size: 30px;
+        margin-bottom: 10px;
+     }
+     .card h4{
+        color: red;
+        font-size: 25px;
+        margin-bottom:10px ;
+     }
+     .card p{
+        color: black;
+        font-size: 20px;
+        line-height: 2rem;
+     }
+     .card button{
+        color: #E3F2FD;
+        margin-top: 25px;
+background-color: #003366;
+font-size: 1.5rem;
+padding: 10px 12px;
+border: 1px solid #003366
+font-weight: 600;
+
+     }
+     #chose h2{
+         padding:50px 0px;
+        color: #003366;
+        text-decoration: underline;
+       font-size: 40px;
+               text-align: center;
+     }
+     .box{
+          border: 4px solid #717130;
+        padding: 25px 20px;
+        margin-bottom: 20px;
+        background-color: antiquewhite; 
+     }
+     #list .li{
+        line-height: 2rem;
+        font-size: 20px;
+        padding: 15px 15px;
+     }
+     footer{
+        border-top: 4px solid #ffcc00;
+        padding: 30px 0px;
+        background-color: black;
+     }
+     footer h1{
+        color: #f9fafb;
+        font-size: 30px;
+        margin-bottom: 20px;
+     }
+     footer address{
+        color:#fffdfd;
+        margin-bottom: 20px;
+        
+         }
+         footer hr{
+            margin-top: 20px;
+         }
+         
